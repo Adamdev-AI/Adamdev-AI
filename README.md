@@ -2,7 +2,7 @@
 
 I code primarily in Python, with a deep focus on **AI Engineering**.
 
-Currently building **Remind Me** — an app that makes revision enjoyable and helps people actually retain what they learn. 🔥 *Coming soon.*
+Currently i have finished building **Remind Me** — an app that makes revision enjoyable and helps people actually retain what they learn. 🔥
 
 ### What I'm working on
 - Exploring **AI Agents** and intelligent systems
