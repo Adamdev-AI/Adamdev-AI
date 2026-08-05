@@ -1,13 +1,14 @@
 ## Hi, I'm Adam 👋
 
 I code primarily in Python, with a deep focus on **AI Engineering**.
-
-Currently i have finished building **Remind Me** — an app that makes revision enjoyable and helps people actually retain what they learn. 🔥
+And i'am also learning C.
 
 ### What I'm working on
 - Exploring **AI Agents** and intelligent systems
 - Learning **PySide6** for desktop application development
 - Experimenting with ideas like Python libraries and full AI-driven PC control
+- Learning C
+- Learn how operating systems work
 
 *Always learning. Always building.* 
 
@@ -24,5 +25,3 @@ Currently i have finished building **Remind Me** — an app that makes revision 
 
 ---
 [![](https://komarev.com/ghpvc/?username=Adamdev-AI&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
